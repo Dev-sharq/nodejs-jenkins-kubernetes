@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/Dev-sharq/node-proj.git'
+                git branch: 'main', url: 'https://github.com/Dev-sharq/nodejs-jenkins-kubernetes.git'
             }
         }
         stage('Install & Test') {
